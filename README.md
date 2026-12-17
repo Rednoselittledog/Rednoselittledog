@@ -1,34 +1,25 @@
-<!-- Cozy Trail V3 — image layout with a readable text alternative. -->
 <p align="center">
-  <img src="./hero-v3.gif" width="100%" alt="Kanin Noisiri — Building useful systems. Exploring new ideas. Turning technology into practical value. Animated gallery of real photographs." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./hero-light.webp">
+    <img src="./hero-dark.webp" width="100%" alt="Kanin Noisiri — Building useful systems, exploring new ideas. Turning technology into practical value. Animated forest and personal photo gallery.">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./cards-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./cards-light.png">
+    <img src="./cards-dark.png" width="100%" alt="About, skills and focus: Python, Git, Nuxt, DevOps, Deep Learning, Agile, Pitching, AI and Automation, Web Development, DevOps and Systems.">
+  </picture>
 </p>
 
-<img src="./about-v3.png" width="100%" alt="About: Computer science student who enjoys building useful systems, experimenting with ideas, and solving real-world problems with others. Beyond tech: hiking and photography." />
-
-<img src="./focus-skills-v3.png" width="100%" alt="Focus: AI and Automation, Web Development with Nuxt, DevOps and Systems. Skills: Python, Git, Nuxt, DevOps, Deep Learning, Agile, Pitching." />
-
-<img src="./highlights-v3.png" width="100%" alt="Highlights and milestones: Coding and AI pitching, February 2025; bicycle spoke tension research collaboration; community and outdoor activities." />
-
 <details>
-<summary>Read profile as text</summary>
+<summary>About &amp; skills (text version)</summary>
 
-## Kanin Noisiri
-Building useful systems. Exploring new ideas. Turning technology into practical value.
+**About** — Computer science student who enjoys turning ideas into useful systems, learning through experimentation, and solving real-world problems. Away from the keyboard: hiking and photography.
 
-## About
-I am a computer science student who enjoys building useful systems, experimenting with ideas, and solving real-world problems with others. Beyond tech: hiking and photography.
+**Skills** — Python · Git · Nuxt · DevOps · Deep Learning · Agile · Pitching
 
-## Focus
-- **AI & Automation** — Make workflows more efficient.
-- **Web Development** — Build practical applications with Nuxt.
-- **DevOps & Systems** — Explore reliable deployment and operations.
-
-## Skills
-Python · Git · Nuxt · DevOps · Deep Learning · Agile · Pitching
-
-## Highlights & milestones
-- Coding & AI pitching — Team presentation, February 2025.
-- Research collaboration — Bicycle spoke tension measurement.
-- Community & outdoor activities — Learning with others beyond the classroom.
+**Focus** — AI & Automation · Web Development · DevOps & Systems
 
 </details>

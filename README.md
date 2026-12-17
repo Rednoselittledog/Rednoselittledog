@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./hero-v18-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="./hero-v18-light.webp">
-    <img src="./hero-v18-dark.webp" width="100%" alt="Kanin Noisiri — Building useful systems, exploring new ideas. Turning technology into business value. Animated forest and personal photo gallery.">
+    <source media="(prefers-color-scheme: dark)" srcset="./hero-v22-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./hero-v22-light.svg">
+    <img src="./hero-v22-dark.svg" width="100%" alt="Kanin Noisiri — Building useful systems, exploring new ideas. Turning technology into business value. Animated forest and personal photo gallery.">
   </picture>
 </p>
 <p align="center">

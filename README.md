@@ -7,9 +7,9 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards-v18-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./cards-v18-light.png">
-    <img src="./cards-v18-dark.png" width="100%" alt="About, Skills and Focus — AI &amp; Automation, Web Development, Product Thinking.">
+    <source media="(prefers-color-scheme: dark)" srcset="./cards-v21-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./cards-v21-light.png">
+    <img src="./cards-v21-dark.png" width="100%" alt="About, Skills and Focus — AI &amp; Automation, Web Development, Product Thinking.">
   </picture>
 </p>
 
